@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Original source transcripts are supplied locally and are not redistributed.
+data/transcripts/*.md
+!data/transcripts/README.md
+
+# KWIC output contains excerpts from original source transcripts.
+outputs/tables/multi_keyword_kwic.csv
